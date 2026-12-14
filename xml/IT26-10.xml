@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+<fields xmlns:xfdf="http://ns.adobe.com/xfdf-transition/"
+><Name
+>BD-1</Name
+><Sex
+>M</Sex
+><Height
+>70 cm</Height
+><Weight
+>10 kg</Weight
+><Rank
+>Junior Data Analyst</Rank
+><Signature
+>BD-1</Signature
+><Date
+>19.08.2026</Date
+><Department
+>Medical Data Department</Department
+><Background
+>BD-1 is an adventurous BD-unit droid originally assigned to Jedi Master Eno Cordova to assist with research on the ancient Zeffo civilization. During the reign of the Galactic Empire, he partnered with Jedi Padawan Cal Kestis. Equipped with locked memory banks containing vital galaxy-wide research, BD-1 became a key ally in the effort to locate a Jedi Holocron and restore the fallen Jedi Order.</Background
+><Strengths
+>Tactical Support: Carries and dispenses bacta Stim canisters to heal companions during combat.
+
+Hacking &amp; Slicing: Uses an upgraded Scomp link to override Imperial security doors, slice terminals, and reprogram enemy droids mid-battle.
+
+Environment Scanning: Rapidly scans ancient ruins, flora, fauna, and technology to extract structural data and tactical intelligence.
+
+Mobility &amp; Utility: Features motorized magnetic clamps for zip-line navigation, an integrated spotlight, and a compact design that lets him ride on a companion's back.
+
+And he is, of course, very cute.</Strengths
+><Weaknesses
+>Lack of Offensive Capability: Possesses no built-in weaponry to directly fight or defend himself against enemies.
+
+Physical Fragility: Small, lightweight chassis leaves him vulnerable to direct physical impacts, heavy blaster fire, and mechanical damage.
+
+Hardware &amp; Memory Dependencies: Requires external physical upgrades to access complex systems and can suffer from encrypted or locked memory banks.</Weaknesses
+><Date_of_birth
+>01.01.3044</Date_of_birth
+><Blood_type
+>Oil</Blood_type
+><Employee_code
+>IT26-10</Employee_code
+><Security_level
+>C</Security_level
+></fields>

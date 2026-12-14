@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fields xmlns:xfdf="http://ns.adobe.com/xfdf-transition/"
+    ><Name
+        >Jackie Chan</Name
+    ><Sex
+        >Null</Sex
+    ><Height
+        >Null</Height
+    ><Weight
+        >Null</Weight
+    ><Rank
+        >Junior Data Analyst</Rank
+    ><field xfdf:original="Security level"
+        >Null</field
+    ><Department
+        >Medical Data Department</Department
+    ><Background
+        >Missing Info.</Background
+    ><Strengths
+        >Missing Info.</Strengths
+    ><Weaknesses
+        >Missing Info.</Weaknesses
+    ><Date_of_birth
+        >Null</Date_of_birth
+    ><Blood_type
+        >Null</Blood_type
+    ><Employee_code
+        >IT26-16</Employee_code
+    ><Security_level
+        >Null</Security_level
+    ></fields>

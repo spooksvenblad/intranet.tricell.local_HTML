@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fields xmlns:xfdf="http://ns.adobe.com/xfdf-transition/"
+    ><Name
+        >McLovin</Name
+    ><Sex
+        >M</Sex
+    ><Height
+        >175 cm</Height
+    ><Weight
+        >63 kg</Weight
+    ><Rank
+        >Junior Data Analyst</Rank
+    ><field xfdf:original="Security level"
+        >C</field
+    ><Department
+        >Medical Data Department</Department
+    ><Background
+        >McLovin grew up as a classic high school outcast, deeply invested in video games, comic books, and 
+    tech. While his friends Seth and Evan are constantly anxious about their social standings, McLovin 
+    operates on his own frequency. He possesses a unique, misplaced optimism and frequently wears 
+    patterned button-up shirts and vests in an attempt to look sophisticated and mature.</Background
+    ><Strengths
+        >McLovin has an innate, dorky charisma that makes people want to hang out with him. He effortlessly 
+    wins over two cynical, bored police officers just by being his weird self.</Strengths
+    ><Weaknesses
+        >McLovin has no streetsmarts, He suffers from delusional confidence, genuinely believing his terrible 
+    lies will convince adults and his extreme social awkwardness and tragic fashion choices make him 
+    stand out for all the wrong reasons.</Weaknesses
+    ><Date_of_birth
+        >03.06.1981</Date_of_birth
+    ><Blood_type
+        >O -</Blood_type
+    ><Employee_code
+        >IT26-09</Employee_code
+    ><Security_level
+        >C</Security_level
+    ></fields>

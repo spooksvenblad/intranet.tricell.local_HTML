@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+<fields xmlns:xfdf="http://ns.adobe.com/xfdf-transition/"
+><Name
+>House</Name
+><Sex
+>M</Sex
+><Height
+>188 cm</Height
+><Weight
+>82 kg</Weight
+><Rank
+>Junior Data Analyst</Rank
+><Department
+>Medical Data Department</Department
+><Background
+>Born to John and Blythe House, Gregory grew up moving constantly across international bases due to his father's career as a Marine Corps aviator.</Background
+><Strengths
+>Medical genius with brilliant diagnostic intuition.</Strengths
+><Weaknesses
+>Is severely limited by his toxic misanthropy, severe Vicodin addiction, and compulsive need to break rules.</Weaknesses
+><Date_of_birth
+>11.6.1959</Date_of_birth
+><Blood_type
+>AB +</Blood_type
+><Security_level
+>C</Security_level
+></fields>

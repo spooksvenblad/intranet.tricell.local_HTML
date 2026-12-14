@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+<fields xmlns:xfdf="http://ns.adobe.com/xfdf-transition/"
+><Name
+>Lara Croft</Name
+><Sex
+>F</Sex
+><Height
+>168 cm</Height
+><Weight
+>60 kg</Weight
+><Rank
+>Junior Data Analyst</Rank
+><Signature
+>Lara Croft</Signature
+><Date
+>19.8.2026</Date
+><Department
+>Medical Data Department</Department
+><Background
+>Lara Croft is an English archaeologist, treasure hunter and tomb raider. Born to an aristocratic family, Lara is generally disinterested in upper class society, finding it stifling and boring. She takes far more interest in delving into the secrets of the past and finding what is believed to not even exist.</Background
+><Strengths
+>Strong enough to bend metal.
+Strong enough to hold metal gate.
+In puzzles, she is strong enough to easily push large amounts of stone blocks in the Great Pyramid.
+Pull down Pillars with relative ease.
+Can kill ancient beings such as the Magdalena and the Deathless one.
+pushes around several stones in Egypt which would be equivalent to 27 tones</Strengths
+><Weaknesses
+>Can be overconfident in her abilities
+A bit cocky
+Can still be killed via normal means as she is only human.
+Isn't superhuman and can be put down with enough stabs, bullet wounds, and fatal blows.
+Lara tends to rely more on long range weaponry and her traditional bullets then CQC, preferring to shoot the enemy rather than punching or kicking them.
+In the reboot timeline, she appears to suffer from PTSD and is not the most mentally stable person, which will sometimes affect her in battle.</Weaknesses
+><Date_of_birth
+>14.2.1992</Date_of_birth
+><Blood_type
+>AB -</Blood_type
+><Employee_code
+>IT26-03</Employee_code
+><Security_level
+>C</Security_level
+></fields>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+<fields xmlns:xfdf="http://ns.adobe.com/xfdf-transition/"
+><Name
+>Emet-Selch</Name
+><Date_of_birth
+>07.09.1489</Date_of_birth
+><Sex
+>M</Sex
+><Blood_type
+>Rh null</Blood_type
+><Height
+>194 cm</Height
+><Weight
+>93 cm</Weight
+><Employee_code
+>IT26-06</Employee_code
+><Rank
+>Junior Data Analyst</Rank
+><Date
+>19/08/2026</Date
+><Department
+>Medical Data Department</Department
+><Background
+>Sorcerer of Eld. One of the unsundered Ascians and member of the Convocation of Fourteen. Keeper of the Underworld. Founder and first Emperor of the Garlean empire. 
+
+Summoned forth Zodiark to halt the Final Days. Zodiark was rended by Hydaelyn, who was summoned as a counter to the countless upcoming sacrifices made to Zodiark, and the world was sundered into 14 shards/reflections.
+
+After the Sundering, Emet-Selch devoted himself to restoring the old world, no matter the cost.</Background
+><Strengths
+>Soul sight, the ability to see past the physical form of someone.
+Patient and composed, especially during crises.
+Political and diplomatic expert.
+Exceptional leadership skills.
+Never leaves problems unsolved.
+Large-scale entity creation and management.</Strengths
+><Weaknesses
+>Arrogant and condescending.
+Emotionally repressed and full of despair.
+Control freak, cannot delegate any work.
+Terrible work-life balance, will spend eternity on a project working non-stop.
+Bad at receiving feedback, is always right even when you prove him wrong.
+Letting go of the past, will spend a lifetime trying to undo what’s lost.
+Tempered by Zodiark, will go against his own personal judgement for the “greater good”.</Weaknesses
+><Security_level
+>C</Security_level
+></fields>

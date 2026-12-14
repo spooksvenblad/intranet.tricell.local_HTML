@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fields xmlns:xfdf="http://ns.adobe.com/xfdf-transition/"
+    ><Name
+        >Edsel</Name
+    ><Sex
+        >M</Sex
+    ><Height
+        >180 cm</Height
+    ><Weight
+        >75 kg</Weight
+    ><Rank
+        >Junior Data Analyst</Rank
+    ><field xfdf:original="Security level"
+        >C</field
+    ><Department
+        >Medical Data Department</Department
+    ><Background
+        >The son of Henry ford, he was the CEO of Ford Motor Company 1919-1943.</Background
+    ><Strengths
+        >Intelligence.</Strengths
+    ><Weaknesses
+        >Physical weakness.</Weaknesses
+    ><Date_of_birth
+        >01.11.1893</Date_of_birth
+    ><Blood_type
+        >A</Blood_type
+    ><Employee_code
+        >IT26-01</Employee_code
+    ><Security_level
+        >C</Security_level
+    ></fields>

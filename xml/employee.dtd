@@ -1,0 +1,27 @@
+<!DOCTYPE employee [
+
+<!ELEMENT employee (Name, Sex, Height, Weight, Rank, Signature, Date, Department, department, Background, Strengths, Weaknesses, Blood_type, Date_of_birth, Employee_code, Security_level)>
+
+<!ELEMENT Name (#PCDATA) >
+<!ELEMENT Sex (#PCDATA) >
+
+<!ELEMENT Height (#PCDATA) >
+<!ELEMENT Weight (#PCDATA) >
+
+<!ELEMENT Rank (#PCDATA) >
+<!ELEMENT Signature (#PCDATA) >
+<!ELEMENT Date (#PCDATA) >
+<!ELEMENT Department (#PCDATA) >
+
+<!ELEMENT Background (#PCDATA) >
+<!ELEMENT Strengths (#PCDATA) >
+<!ELEMENT Weaknesses (#PCDATA) >
+
+<!ELEMENT Blood_type (#PCDATA) >
+<!ELEMENT Date_of_birth (#PCDATA) >
+<!ELEMENT Employee_code (#PCDATA) >
+<!ELEMENT Security_level (#PCDATA) >
+
+
+
+]>

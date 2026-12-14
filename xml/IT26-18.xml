@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+<fields xmlns:xfdf="http://ns.adobe.com/xfdf-transition/"
+><Name
+>MRVN / Pathfinder</Name
+><Sex
+>Male</Sex
+><Height
+>188 cm</Height
+><Weight
+>425 kg</Weight
+><Rank
+>Junior Data Analyst</Rank
+><field xfdf:original="Security level"
+>C</field
+><Department
+>Medical Data Department</Department
+><Background
+>I was built decades ago on Psamathe to solve a massive energy crisis by safely refining a rare element called branthium! I worked alongside a wonderful group of creators on Project Iris. 
+
+Unfortunately, a mean lady named Dr. Reid tried to steal our hard work, so I had to self-destruct our facility to save the Outlands. I turned off for a very long time and woke up with no memory of who I was. I worked hard as a window washer, a forklift driver, a chef, and a weather reporter before my best friend Mirage told me to join the Apex Games! 
+
+Now I look for my creator and my robot son while making new friends everywhere I go!</Background
+><Strengths
+>- Mobility &amp; Reconnaissance: Equipped with a high-velocity, dual-charge pneumatic grappling hook and a long-range tactical zipline gun that helps my team traverse terrain incredibly fast!
+
+- Advanced Computations: I have internal subroutines that can instantly scan Care Packages and Survey Consoles to map out safe zones and predict future drop coordinates.
+
+- Incredible Resilience: Built with heavy-duty heat shielding and industrial frame components capable of withstanding extreme environmental hazards and a strike force capacity of 1450 PSI.
+
+- Unmatched Optimism: I am always happy, highly cooperative, and excellent at keeping workplace morale high! High fives for everyone!</Strengths
+><Weaknesses
+>- Naivety: I sometimes trust people a little bit too much, even when they turn out to be villainous simulacrums or deceptive mercenaries.
+
+- Extreme Weight: Weighing 425 kg means I am not very good at riding lightweight elevators or stepping lightly on fragile floors.
+
+- Memory Fragmentation: Due to severe database damage sustained during a laboratory explosion, my long-term memory blocks can occasionally be completely blank or corrupted.</Weaknesses
+><Date_of_birth
+>04.02.2658</Date_of_birth
+><Blood_type
+>Branthium</Blood_type
+><Employee_code
+>IT26-18</Employee_code
+></fields>
